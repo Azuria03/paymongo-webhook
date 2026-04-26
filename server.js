@@ -16,8 +16,8 @@ const sheets = google.sheets({ version: 'v4', auth });
 // ===== Function to write to Google Sheets =====
 async function writeToSheet(status, paymentId) {
   await sheets.spreadsheets.values.append({
-    spreadsheetId: '1EUve2PVfHOnT3xbLkUSE0nmcOsuoA8ledR9EkzHIzrU', // 🔥 REPLACE THIS
-    range: 'Sheet1!A:C',
+    spreadsheetId: '1dQzg8JVI05ohxNB0UnEe_cu3wC3iCF5BjhvDQ-6tB5Y', // 🔥 REPLACE THIS
+    range: 'Payment!A:C',
     valueInputOption: 'USER_ENTERED',
     requestBody: {
       values: [
